@@ -1,0 +1,6 @@
+@LiberAI_HostAddress = http://localhost:5191
+
+GET {{LiberAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
