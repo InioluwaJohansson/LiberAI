@@ -1,5 +1,5 @@
-﻿using FullPost.Models.DTOs;
-namespace FullPost.Authentication;
+﻿using LiberAI.Models.DTOs;
+namespace LiberAI.Authentication;
 public interface IJWTAuthentication
 {
     string GenerateToken(LoginResponse loginResponse);

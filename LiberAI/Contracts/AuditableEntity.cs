@@ -1,4 +1,4 @@
-namespace FullPost.Contracts;
+namespace LiberAI.Contracts;
 
 public abstract class AuditableEntity : BaseEntity, IAuditableEntity, ISoftDelete
 {

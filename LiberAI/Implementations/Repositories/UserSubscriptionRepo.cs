@@ -1,0 +1,18 @@
+using Microsoft.EntityFrameworkCore;
+using LiberAI.Context;
+using LiberAI.Entities;
+using LiberAI.Interfaces.Respositories;
+
+namespace LiberAI.Implementations.Respositories;
+
+public class UserSubscriptionRepo : BaseRepository<UserSubscription>, IUserSubscriptionRepo
+{
+    public UserSubscriptionRepo(LiberAIContext _context)
+    {
+        context = _context;
+    }
+    public async Task<IList<UserSubscription>> GetUserSubscriptionsAsync(int userId)
+    {
+        return await context.UserSubscriptions.Include(x => x.Plan).Where(x => x.UserId == userId && x.IsDeleted == false).ToListAsync();
+    }
+}

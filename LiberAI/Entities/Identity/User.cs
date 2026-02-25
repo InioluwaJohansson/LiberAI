@@ -1,15 +1,17 @@
-﻿using FullPost.Contracts;
-using FullPost.Entities;
-using FullPost.Models.Enums;
+﻿using LiberAI.Contracts;
+using LiberAI.Entities;
+using LiberAI.Models.Enums;
 
-namespace FullPost.Entities.Identity;
+namespace LiberAI.Entities.Identity;
 
 public class User : AuditableEntity
 {
     public string UserName { get; set; }
     public string Email { get; set; }
     public string Password { get; set; }
-    public bool AutoSubscribe { get; set; }
-    public SubscriptionPlans SubscriptionPlan { get; set; }
-    public Customer Customer { get; set; }
+    public UserDetails UserDetails { get; set; }
+    public string GoogleId { get; set; } = "";
+    public string GoogleAccessToken { get; set; } = "";
+    public string GoogleRefreshToken { get; set; } = "";
+    public DateTime GoogleTokenExpiry { get; set; }
 }

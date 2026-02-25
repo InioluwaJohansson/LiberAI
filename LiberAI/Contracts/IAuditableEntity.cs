@@ -1,4 +1,4 @@
-namespace FullPost.Contracts;
+namespace LiberAI.Contracts;
 
 public interface IAuditableEntity
 {

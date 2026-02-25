@@ -1,10 +1,10 @@
 ﻿using System.Security.Claims;
 using System.Text;
 using System.IdentityModel.Tokens.Jwt;
-using FullPost.Models.DTOs;
+using LiberAI.Models.DTOs;
 using Microsoft.IdentityModel.Tokens;
 
-namespace FullPost.Authentication;
+namespace LiberAI.Authentication;
 public class JWTAuthentication : IJWTAuthentication
 {
     IConfiguration config;
